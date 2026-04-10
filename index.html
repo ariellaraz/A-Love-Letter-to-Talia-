@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>For Talia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="page-home">
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="index.html">For Talia</a>
+        <nav class="nav">
+          <a class="nav-link nav-link-current" href="index.html">Home</a>
+          <a class="nav-link" href="about.html">About</a>
+          <a class="nav-link" href="gallery.html">Gallery</a>
+        </nav>
+      </header>
+
+      <main class="hero">
+        <section class="letter-stage" aria-label="Interactive love letter">
+          <p class="eyebrow eyebrow-centered">A little pick-me-up for hard days</p>
+          <h1 class="hero-title">Dear Talia, I’ve got something I need to tell you.</h1>
+          <button
+            class="letter-button"
+            id="letter-button"
+            type="button"
+            aria-expanded="false"
+            aria-controls="letter-card"
+          >
+            <span class="spark spark-left"></span>
+            <span class="spark spark-right"></span>
+
+            <div class="letter-card" id="letter-card">
+              <div class="letter-paper">
+                <p class="letter-greeting">Dear Talia,</p>
+                <p class="letter-prompt" id="letter-prompt">
+                  Click to open your letter.
+                </p>
+                <p class="letter-message is-hidden" id="letter-message"></p>
+                <p class="letter-signoff">Love always</p>
+              </div>
+
+              <div class="envelope">
+                <div class="envelope-flap"></div>
+                <div class="envelope-heart">T</div>
+                <div class="envelope-front"></div>
+              </div>
+            </div>
+          </button>
+
+          <div class="controls">
+            <button class="pill-button" id="next-message" type="button">
+              Show another reason
+            </button>
+            <a class="text-link" href="about.html">Why I made this</a>
+            <a class="text-link" href="gallery.html">Gallery wall</a>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <div id="heart-layer" aria-hidden="true"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
